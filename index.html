@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr. Margaret Halstead — Faculty Portfolio (Demo)</title>
+    <meta
+      name="description"
+      content="Academic faculty portfolio of Dr. Margaret Halstead (fictional demo profile), Associate Professor of Environmental Systems Engineering at Westfield College."
+    />
+    <meta name="author" content="DYPOEI Incubation Center" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2310243A'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23C5A059' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23FFFFFF'%3EMH%3C/text%3E%3C/svg%3E"
+    />
+    <meta property="og:title" content="Dr. Margaret Halstead — Faculty Portfolio (Demo)" />
+    <meta
+      property="og:description"
+      content="Multi-page university faculty portfolio showcasing education, teaching, research, peer-reviewed publications, honors, and academic contact information."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('faculty-portfolio-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-[#10243A] dark:bg-[#0A1624] dark:text-[#F5F7FA] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
